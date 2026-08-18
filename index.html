@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Flashcards UNAM</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+
+  <div class="header">
+    <div class="badge">UNAM · ÁREA 3</div>
+    <h1>🧠 Banco de preguntas</h1>
+    <p>Piensa la respuesta antes de voltear la tarjeta.</p>
+  </div>
+
+  <div class="stats">
+    <div>
+      <strong id="counter">1 / 1</strong>
+      <span>pregunta</span>
+    </div>
+
+    <div>
+      <strong id="score">0%</strong>
+      <span>aciertos</span>
+    </div>
+
+    <div>
+      <strong id="errorCount">0</strong>
+      <span>errores</span>
+    </div>
+  </div>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <div class="subject" id="subject">Historia</div>
+
+  <div class="card" id="card">
+
+    <div class="card-inner">
+
+      <div class="card-front">
+
+        <div class="label">PREGUNTA</div>
+
+        <div class="question" id="question"></div>
+
+        <div class="options" id="options"></div>
+
+        <div class="tap">
+          👆 Toca para ver la respuesta
+        </div>
+
+      </div>
+
+
+      <div class="card-back">
+
+        <div class="label">RESPUESTA CORRECTA</div>
+
+        <div class="answer" id="answer"></div>
+
+        <div class="tap">
+          👆 Toca para volver
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="answer-buttons">
+
+    <button class="wrong" id="wrong">
+      🥲 Me equivoqué
+    </button>
+
+    <button class="correct" id="correct">
+      💗 Me la sabía
+    </button>
+
+  </div>
+
+
+  <div class="navigation">
+
+    <button id="prev">←</button>
+
+    <button id="next">Siguiente →</button>
+
+  </div>
+
+
+  <div class="bottom-buttons">
+
+    <button id="shuffle">🔀 Mezclar</button>
+
+    <button id="review">🚨 Repasar errores</button>
+
+    <button id="all">📚 Todas</button>
+
+  </div>
+
+
+  <div class="message" id="message"></div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
